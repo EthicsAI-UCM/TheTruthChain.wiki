@@ -49,7 +49,7 @@ Es posible que de cara a los siguientes Sprint, especialmente si cuentan con may
 
 Deberíamos evitar divagar en reuniones e ir más al grano, especialmente en reuniones de planificación o de aclaración.
 
-## Conclusión de la Retrospectiva
+## Conclusión del Sprint Retrospective
 
 Este Sprint ha concluido de forma satisfactoria para el equipo: hemos cumplido los objetivos y no hemos tenido apenas problemas de organización ni de grupo. Es cierto que quedan detalles por mejorar, pero en general el equipo trabaja de forma productiva y cómoda.
 
