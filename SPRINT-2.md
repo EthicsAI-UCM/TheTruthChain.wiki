@@ -27,24 +27,28 @@ En general, el desarrollo de este sprint ha sido satisfactorio
 
 # SPRINT RETROSPECTIVE
 
-*Start Doing*
+**Start Doing**
 
 En el Sprint anterior se barajó la posibilidad de usar historias de usuario. Aún no lo hemos adaptado en este Sprint, en parte porque aún no sabemos cómo encajarlo y, por otro, el grupo tiene opiniones divididas al respecto. Intentaremos llegar a un acuerdo. 
 
 En este Sprint, hemos organizado todo desde un principio. 
 
-*Stop Doing*
+**Stop Doing**
 
 La organización del documento principal y los anexos ha sido un poco desordenada al principio. Tenemos que mantenerlo más ordenado para facilitar el trabajo en equipo.
 
-*Keep Doing*
+**Keep Doing**
 
 Hemos organizado desde un inicio las tareas a hacer, hemos separado las tareas en obligatorias y “características añadidas opcionales” para priorizar mejor las tareas a realizar. De esta forma, el desarrollo del Sprint ha sido más flexible al tener tareas que podríamos realizar en caso de tener tiempo o podríamos dejar si, por lo que sea, nos veíamos faltos de tiempo. Esta metodología también produce tranquilidad.
 
-*More of*
+**More of**
 
 Mantener más comunicación en el desarrollo del trabajo.
 
-*Less of*
+**Less of**
 
 Es posible que nos ayude aclarar algunas ideas bien para evitar confusiones en el grupo.
+
+## Conclusiones del Sprint Retrospective:
+
+En general, el balance del Sprint es positivo: planificar las tareas desde el principio y separarlas en obligatorias y opcionales nos dio flexibilidad y tranquilidad, así que lo mantendremos. Aun así, la organización inicial de los documentos fue algo desordenada y algunas ideas no estaban claras para todos, lo que generó confusiones. En el siguiente Sprint acordaremos desde el inicio una estructura común para los documentos, nos comunicaremos más durante el trabajo y debatiremos en grupo si incorporamos las historias de usuario y cómo hacerlo.
