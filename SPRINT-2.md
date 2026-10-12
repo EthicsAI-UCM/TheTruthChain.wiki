@@ -25,5 +25,26 @@ En general, el desarrollo de este sprint ha sido satisfactorio
 * Sin embargo, por una mala gestión del tiempo y dependencias de tareas, no completamos una de las tareas que pusimos para este sprint. En concreto, decidimos bloquear la tarea de explicabilidad en capas hasta que estuvieran finalizados el diseño de la arquitectura y de la interfaz. A pesar de ello, la tarea no era esencial para cumplir los requisitos que se pedía y no ha afectado a nuestra entrega final.
 
 
-
 # SPRINT RETROSPECTIVE
+
+*Start Doing*
+
+En el Sprint anterior se barajó la posibilidad de usar historias de usuario. Aún no lo hemos adaptado en este Sprint, en parte porque aún no sabemos cómo encajarlo y, por otro, el grupo tiene opiniones divididas al respecto. Intentaremos llegar a un acuerdo. 
+
+En este Sprint, hemos organizado todo desde un principio. 
+
+*Stop Doing*
+
+La organización del documento principal y los anexos ha sido un poco desordenada al principio. Tenemos que mantenerlo más ordenado para facilitar el trabajo en equipo.
+
+*Keep Doing*
+
+Hemos organizado desde un inicio las tareas a hacer, hemos separado las tareas en obligatorias y “características añadidas opcionales” para priorizar mejor las tareas a realizar. De esta forma, el desarrollo del Sprint ha sido más flexible al tener tareas que podríamos realizar en caso de tener tiempo o podríamos dejar si, por lo que sea, nos veíamos faltos de tiempo. Esta metodología también produce tranquilidad.
+
+*More of*
+
+Mantener más comunicación en el desarrollo del trabajo.
+
+*Less of*
+
+Es posible que nos ayude aclarar algunas ideas bien para evitar confusiones en el grupo.
