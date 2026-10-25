@@ -45,7 +45,7 @@ Además, tras el debate debemos profundizar más en el proyecto y blindarse ante
 * Hemos identificado los usuarios y colectivos más vulnerables y hemos analizado sesgos a los que podríamos tener que hacer frente durante el desarrollo de nuestro sistema. Algunos tienen que ver con los datos, el modelo, infrarrepresentación y estigmatización. De esta forma podremos adelantarnos y podremos tomar medidas informadas.
 * Hemos definidio compromisos de diseños y métricas de equidad que aseguren un trato justo a todo el mundo. 
 
-## Conclusiones del Sprint Review
+## Conclusiones del Sprint Review:
 * Hemos cumplido con todas las tareas propuestas y por tanto hemos cerrado 4 historias de usuario.
 * Sprint satisfactorio.
 
