@@ -37,3 +37,36 @@ Tareas Backlog:
 
 Además, tras el debate debemos profundizar más en el proyecto y blindarse ante todas las críticas definidas
 
+# SPRINT REVIEW
+
+...
+
+
+# SPRINT RETROSPECTIVE
+
+**Start Doing**
+
+Se considera que puede ser buena idea realizar un bosquejo o esquema inicial para decidir cómo organizar los apéndices y el documento principal (qué va en anexo, qué va en el documento principal, a qué letra corresponde cada apéndice, etc.).
+
+**Stop Doing**
+
+Redactar cada parte por separado sin revisar cómo encaja con el resto. Esto provoca contradicciones entre el documento principal y los apéndices. Aun así, nos hemos percatado a tiempo y hemos realizado los cambios y las comunicaciones necesarias para solucionarlo.
+
+**Keep Doing**
+
+Al final, hemos optado por crear historias de usuario, que nos han ayudado a organizar mejor el trabajo en bloques de los que se derivan las tareas y a tener objetivos más claros. En principio, se intentarán mantener para los próximos sprints. También hemos ordenado mejor los apéndices.
+
+En general, el proceso de trabajo ha sido más ordenado y limpio.
+
+**More of**
+
+Deberíamos comunicarnos más para evitar confusiones o contradicciones en los diferentes documentos, especialmente para evitar cambios en fases tardías del sprint (por ejemplo, tener una idea de qué escala de gravedad usar para los riesgos para evitar incoherencias o usar escalas diferentes). En este caso, ha mejorado mucho respecto al Sprint anterior, pero es mejorable para los siguientes Sprints.
+
+**Less of**
+
+Repetir contenido entre el documento principal y los apéndices. El texto principal debería resumir y remitir al apéndice, no duplicarlo.
+
+## Conclusiones del Sprint Retrospective:
+
+En general, este Sprint ha sido más ordenado que el anterior. Las historias de usuario nos han ayudado a dividir el trabajo en bloques y a tener objetivos más claros, y hemos mejorado la organización de los apéndices, así que mantendremos ambas prácticas. Aun así, todavía surgieron algunos cambios de criterio en fases tardías, como la escala de gravedad de los riesgos, que provocaron incoherencias entre documentos. Para el próximo Sprint haremos un esquema inicial de cómo se organizan el documento principal y los apéndices, y reforzaremos la comunicación para acordar estos criterios desde el principio.
+
