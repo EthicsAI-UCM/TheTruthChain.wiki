@@ -38,8 +38,16 @@ Tareas Backlog:
 Además, tras el debate debemos profundizar más en el proyecto y blindarse ante todas las críticas definidas
 
 # SPRINT REVIEW
+* Hemos profundizado y aclarado los aspectos mencionados en el debate del Sprint2
+* Hemos profundizado en los riesgos teniendo en cuenta su probabilidad y evaluación. También hemos desarrollado en la tabla como prevenirlos.
+* Hemos analizado lineas rojas, las emergencias y creado un canal de reclamaciones.
+* Hemos imaginado posibles puntos que frenen o pongan en peligro nuestro proyecto con respecto al futuro. Nuestra conclusión ha sido el aumento de la desinformación, problemas con la financiación y cambios en las leyes.
+* Hemos identificado los usuarios y colectivos más vulnerables y hemos analizado sesgos a los que podríamos tener que hacer frente durante el desarrollo de nuestro sistema. Algunos tienen que ver con los datos, el modelo, infrarrepresentación y estigmatización. De esta forma podremos adelantarnos y podremos tomar medidas informadas.
+* Hemos definidio compromisos de diseños y métricas de equidad que aseguren un trato justo a todo el mundo. 
 
-...
+## Conclusiones del Sprint Review
+* Hemos cumplido con todas las tareas propuestas y por tanto hemos cerrado 4 historias de usuario.
+* Sprint satisfactorio.
 
 
 # SPRINT RETROSPECTIVE
