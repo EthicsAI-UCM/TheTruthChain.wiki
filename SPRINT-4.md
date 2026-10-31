@@ -1,5 +1,5 @@
 # SPRINT PLANNING
-Para este sprint, el objetivo es analizar riesgos y sesgos que pueda tener nuestro proyecto, estudiar quien puede ser los actores más afectados y buscar soluciones para prevenir o minimizar sus consecuencias.
+Para este sprint, el objetivo es analizar y estudiar toda la parte de propiedad intelectual de nuestro poryecto. Esto incluye licencias, marca o copyright.
 
 ## HISTORIAS DE USUARIO PARA EL SPRINT 3
 ### HU-05-S4
