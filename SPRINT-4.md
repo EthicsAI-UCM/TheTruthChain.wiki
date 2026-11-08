@@ -39,7 +39,7 @@ Además, tras el debate debemos profundizar más en el proyecto y blindarse ante
 
 ## Conclusiones del Sprint Review:
 
-Hemos cumplido a tiempo con todas las tareas obligatorias, por lo que ha sido un sprint existoso.
+Hemos cumplido a tiempo con todas las tareas obligatorias, por lo que ha sido un sprint exitoso.
 
 
 # SPRINT RETROSPECTIVE
