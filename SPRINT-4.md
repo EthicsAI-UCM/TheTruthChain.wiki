@@ -30,8 +30,16 @@ Además, tras el debate debemos profundizar más en el proyecto y blindarse ante
 
 # SPRINT REVIEW
 
+* Hemos seleccionado una licencia de codigo libre con copyleft AGPLv3. También hemos definido cómo trataremos las licencias de las bibliotecas, informes y documentación.
+* Hemos abordado el modelo de negocio basado en software
+* Revisión de nombres y marca, hemos mirado que no existen conflictos en la Unión Europea y hemos creado un logo
+* Hemos planteado un plan de entrenamiento de los modelos que respete los derechos de autor
+* Hemos añadido los archivos LICENSE, CODE_OF_CONDUCT.md y CONTRIBUTING.md del repositorio
+* Hemos repasado algunos aspectos del debate
 
 ## Conclusiones del Sprint Review:
+
+Hemos cumplido a tiempo con todas las tareas obligatorias, por lo que ha sido un sprint existoso.
 
 
 # SPRINT RETROSPECTIVE
